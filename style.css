@@ -1,0 +1,10 @@
+.bg-box {
+  /* width: 100%; */
+  height: 420px;
+border: solid red;
+background-image: url(https://i.pinimg.com/736x/aa/6a/b9/aa6ab9b0ab7dd3afa3c98a7783912bcd.jpg),
+url(https://www.freeiconspng.com/uploads/grass-png-images-pictures-transparent-28.png), url(https://i.pinimg.com/1200x/e2/1e/4a/e21e4a8873db911f9d6dce78269c330e.jpg), url(https://i.pinimg.com/736x/6e/98/40/6e9840ce928dcfd3aa06ec63eb87ca76.jpg), url(http://i.pinimg.com/1200x/06/51/4e/06514e5a6be8dc0d4c7f2f797aa46228.jpg);
+background-position:top center, bottom center,  center, right,left;
+background-size: 50px, 200px,300px, 50px, 50px ;
+background-repeat: repeat-x, repeat-x, no-repeat, repeat-y, repeat-y;
+}
